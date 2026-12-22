@@ -28,7 +28,7 @@ Be warned, I don't really use this anymore because I kinda lost interest in the 
 <!--START_SECTION:waka-->
 
 ```rust
-From: 04 June 2025 - To: 19 December 2026
+From: 04 June 2025 - To: 20 December 2026
 
 Total Time: 1,327 hrs 22 mins
 
