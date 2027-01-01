@@ -28,17 +28,17 @@ Be warned, I don't really use this anymore because I kinda lost interest in the 
 <!--START_SECTION:waka-->
 
 ```rust
-From: 04 June 2025 - To: 29 December 2026
+From: 04 June 2025 - To: 30 December 2026
 
-Total Time: 1,383 hrs 2 mins
+Total Time: 1,386 hrs 7 mins
 
-C++                821 hrs 47 mins       >>>>>>>>>>>>>>>----------   58.84 %
-Python             114 hrs 48 mins       >>-----------------------   08.22 %
-Rust               112 hrs 51 mins       >>-----------------------   08.08 %
-Markdown           110 hrs 22 mins       >>-----------------------   07.90 %
+C++                824 hrs 39 mins       >>>>>>>>>>>>>>>----------   58.92 %
+Python             114 hrs 59 mins       >>-----------------------   08.21 %
+Rust               112 hrs 51 mins       >>-----------------------   08.06 %
+Markdown           110 hrs 22 mins       >>-----------------------   07.89 %
 Nix                45 hrs 44 mins        >------------------------   03.27 %
 CMake              33 hrs                >------------------------   02.36 %
-Bash               31 hrs 30 mins        >------------------------   02.26 %
+Bash               31 hrs 30 mins        >------------------------   02.25 %
 C                  23 hrs 54 mins        -------------------------   01.71 %
 Other              13 hrs 35 mins        -------------------------   00.97 %
 TeX                11 hrs 45 mins        -------------------------   00.84 %
